@@ -661,14 +661,14 @@ files = [
 
 [[package]]
 name = "janome"
-version = "0.5.2"
+version = "0.5.3"
 description = "Janome is a Japanese morphological analysis engine written in pure Python."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "janome-0.5.2-py3-none-any.whl", hash = "sha256:216c78e3f24ae5f25a20a5e3b4386432f4b85b3a4c367fb485dd849b866ce1eb"},
-    {file = "janome-0.5.2.tar.gz", hash = "sha256:53ba04aa68f0a35410db418936460ab66764ac5621c655080c5f5a58b99f83ed"},
+    {file = "janome-0.5.3-py3-none-any.whl", hash = "sha256:1a417024a3d406d4136245740a575dee58e9c951407d920738a2195c5e2aca24"},
+    {file = "janome-0.5.3.tar.gz", hash = "sha256:2930821bdffb275a2cef96b7e81e792545813f59a4d1437623cd470870314e23"},
 ]
 
 [[package]]
@@ -1356,4 +1356,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "053ce50c615dbb54fd66b9ac6fce8ccf77384e2ac43f0126215471396370ca89"
+content-hash = "4269ae12fd4019ea69a74f66a74e3e3faa2a37c8f69153748df724408f977fb7"
